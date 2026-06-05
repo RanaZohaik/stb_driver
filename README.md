@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # stb_driver
 
 A new Flutter project.
@@ -62,3 +63,6 @@ If you want, I can now:
 - Replace mock calls with real API calls using your backend URL and example responses,
 - Add environment config for different backends, or
 - Run the app locally and verify screens on an emulator.
+=======
+# stb_driver
+>>>>>>> 4bd92932b908890037fc2ce0bb83c630924d41f4
